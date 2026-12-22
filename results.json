@@ -1,0 +1,62 @@
+{
+  "shared": {
+    "0.6": {
+      "precision": 95.7,
+      "recall": 96.2,
+      "expected precision": 93.9,
+      "found": 11591,
+      "true": 11527
+    },
+    "0.0": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "expected precision": 0.0,
+      "found": 0,
+      "true": 0
+    },
+    "0.05": {
+      "precision": 27.4,
+      "recall": 26.7,
+      "expected precision": 61.8,
+      "found": 951,
+      "true": 977
+    },
+    "0.2": {
+      "precision": 83.4,
+      "recall": 91.8,
+      "expected precision": 74.5,
+      "found": 4118,
+      "true": 3741
+    },
+    "0.95": {
+      "precision": 99.5,
+      "recall": 97.4,
+      "expected precision": 99.1,
+      "found": 17783,
+      "true": 18160
+    }
+  },
+  "ways": {
+    "samething": {
+      "precision": 95.7,
+      "recall": 96.2
+    },
+    "the same words": {
+      "precision": 99.9,
+      "recall": 7.8
+    },
+    "one limit for shared words, chosen with the answers": {
+      "precision": 83.4,
+      "recall": 88.1
+    },
+    "every clue on its own, weights from the answers": {
+      "precision": 97.8,
+      "recall": 82.0
+    }
+  },
+  "sizes": [
+    1535.1,
+    1543.2
+  ],
+  "seconds": 0.61
+}
